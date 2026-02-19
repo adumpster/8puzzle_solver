@@ -1,13 +1,6 @@
-# 8-Puzzle — A* Heuristic Experiments (Python, OOP)
+# 8-Puzzle — A* Heuristic Experiments 
 
-This matches the assignment requirements:
-- Check **solvability** using inversion parity.
-- Create **10 random solvable 8-puzzle instances**.
-- Solve each instance using **A\*** with:
-  1) misplaced tiles
-  2) Manhattan distance
-  3) another heuristic (Manhattan + Linear Conflict)
-- Record (per run): **runtime (sec)**, **solution length**, and **nodes removed from the frontier**.
+
 
 ## Folder layout
 ```
